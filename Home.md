@@ -1,2 +1,3 @@
+This wiki is not maintained. 
 
-This wiki is not maintained. You can find our documentation at http://www.kimai.org/documentation/
+You can find our documentation at http://www.kimai.org/documentation/
