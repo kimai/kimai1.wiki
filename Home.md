@@ -1,6 +1,11 @@
 
 Kimai 1 was replaced by a complete rewrite in 2018, you should upgrade immediately!
 
+**Kimai 1 is not maintained any longer, please <a href="https://www.kimai.org/documentation/migration-v1.html">upgrade to Kimai 2</a> now**
+
+There is <a href="https://www.kimai.org/store/keleo-installation-support.html">paid support</a> available and you can even move to our <a href="https://www.kimai.cloud" target="_blank">hosted cloud</a>.
+
+
 ## Server requirements
 
 Kimai 1 requires at least:
