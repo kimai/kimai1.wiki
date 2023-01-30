@@ -1,11 +1,3 @@
----
-title: Kimai Remote Api
-description: Legacy documentation for Kimai 1
-permalink: /v1/api.html
-url_v2: /documentation/rest-api.html
-slug: v1-api
-layout: v1
----
 
 This part of the documentation is dedicated for developers who want to make 3rd party applications that use Kimai as a backend. 
 The current version contains two ways to access the API:
